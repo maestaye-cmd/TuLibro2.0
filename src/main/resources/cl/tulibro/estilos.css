@@ -1,0 +1,5 @@
+.root { -fx-font-size: 13px; -fx-background-color: #f7f4ee; }
+.titulo { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2f4858; }
+.button { -fx-background-color: #2f4858; -fx-text-fill: white; -fx-background-radius: 5; }
+.button.peligro { -fx-background-color: #a23b3b; }
+.error { -fx-text-fill: #a23b3b; }
