@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="cl.tulibro.controller.MainController" spacing="10">
+  <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+  <Label text="TuLibro" styleClass="titulo"/>
+  <TextField fx:id="txtBuscar" promptText="Buscar por código o cliente"/>
+  <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+    <columns>
+      <TableColumn fx:id="colCodigo" text="Código" prefWidth="120"/>
+      <TableColumn fx:id="colTitulo" text="Título" prefWidth="220"/>
+      <TableColumn fx:id="colTipo" text="Tipo" prefWidth="80"/>
+      <TableColumn fx:id="colEncuadernacion" text="Encuadernación" prefWidth="130"/>
+      <TableColumn fx:id="colFormato" text="Formato digital" prefWidth="125"/>
+      <TableColumn fx:id="colCliente" text="Cliente" prefWidth="180"/>
+      <TableColumn fx:id="colEstado" text="Estado" prefWidth="110"/>
+      <TableColumn fx:id="colPrecio" text="Precio" prefWidth="90"/>
+    </columns>
+  </TableView>
+  <HBox spacing="10">
+    <Button text="Nuevo" onAction="#nuevo"/>
+    <Button fx:id="btnEditar" text="Editar" onAction="#editar"/>
+    <Button fx:id="btnEliminar" text="Eliminar" onAction="#eliminar" styleClass="peligro"/>
+  </HBox>
+</VBox>
